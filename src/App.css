@@ -1,0 +1,105 @@
+.todo-app {
+  max-width: 800px;
+  margin: 30px 140px;
+  padding: 0 20px;
+}
+.app-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* Style 3 tab */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+.tab {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  font-size: 1.3rem;
+  color: #555;
+  cursor: pointer;
+  position: relative;
+}
+.tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #007bff;
+}
+
+/* Khu vực thêm todo mới */
+.add-todo-area {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+.todo-input {
+  flex: 1;
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1.1rem;
+}
+.add-btn {
+  padding: 0 50px;
+  border: none;
+  border-radius: 10px;
+  background: #007bff;
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Danh sách todo */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.todo-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.7rem;
+  color: #222;
+  cursor: pointer;
+}
+.todo-checkbox {
+  width: 28px;
+  height: 28px;
+  accent-color: #007bff; 
+}
+/* Style todo đã hoàn thành */
+.todo-item.completed .todo-content {
+  text-decoration: line-through;
+  color: #666;
+}
+
+/* Nút xóa tất cả ở tab Completed */
+.delete-all-btn {
+  display: block;
+  margin-left: auto; /* Căn sang bên phải */
+  padding: 15px 50px;
+  border: none;
+  border-radius: 5px;
+  background: #ff2b2b; /* Màu đỏ giống hình */
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
